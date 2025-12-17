@@ -1,0 +1,20 @@
+.user-card {
+  width: 300px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.user-card h2 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #333;
+}
+
+.user-card p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 14px;
+}
